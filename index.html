@@ -65,22 +65,22 @@
 
     <!-- Sticky Navigation Bar -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-24 py-2 flex items-center justify-between gap-4">
-            <!-- Brand Logo / Title + PUC & IAG Logo above NUPIN -->
-            <a href="#" class="flex flex-col items-start group py-1">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+            <!-- Brand Logo / Title + Large PUC & IAG Logo above NUPIN -->
+            <a href="#" class="flex flex-col items-start group py-1 shrink-0">
                 <img
                     src="https://raw.githubusercontent.com/NupinIAGRio/site/main/Logo-PUC-e-IAG-preta.svg"
                     alt="Logomarca PUC-Rio e IAG"
-                    class="h-6 sm:h-7 w-auto object-contain mb-1.5"
-                    onerror="this.src='https://placehold.co/240x40/FFFFFF/000000?text=PUC-Rio+%2B+IAG'"
+                    class="h-14 sm:h-16 md:h-[4.25rem] w-auto object-contain mb-2"
+                    onerror="this.src='https://placehold.co/320x72/FFFFFF/000000?text=PUC-Rio+%7C+IAG'"
                 >
                 <div class="flex items-center space-x-3">
-                    <div class="bg-pucDarkBlue group-hover:bg-pucLightBlue text-white font-display font-black text-xl px-3 py-1 transition-colors">
+                    <div class="bg-pucDarkBlue group-hover:bg-pucLightBlue text-white font-display font-black text-xl sm:text-2xl px-3.5 py-1 transition-colors">
                         NUPIN
                     </div>
-                    <div class="hidden sm:block font-display">
-                        <span class="block font-bold text-xs uppercase tracking-wider text-black">Núcleo de Pesquisas</span>
-                        <span class="block text-[10px] uppercase tracking-widest text-black">em Negócios Internacionais</span>
+                    <div class="font-display leading-tight">
+                        <span class="block font-bold text-xs sm:text-sm uppercase tracking-wider text-black">Núcleo de Pesquisas</span>
+                        <span class="block text-[11px] sm:text-xs uppercase tracking-widest text-black">em Negócios Internacionais</span>
                     </div>
                 </div>
             </a>
@@ -106,7 +106,7 @@
             </div>
 
             <!-- Mobile / Tablet Menu Button -->
-            <div class="xl:hidden flex items-center">
+            <div class="xl:hidden flex items-center shrink-0">
                 <button id="mobile-menu-btn" class="bg-pucDarkBlue hover:bg-pucLightBlue text-white p-2.5 focus:outline-none transition-colors" aria-label="Abrir Menu">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
@@ -155,8 +155,8 @@
                     <div class="bg-pucDarkBlue p-4">
                         <img id="img-hero-featured" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Pesquisa NUPIN PUC-Rio" class="w-full h-72 object-cover" onerror="this.src='https://placehold.co/600x400/030053/ffffff?text=NUPIN+Research'">
                         <div class="bg-white p-4 mt-4">
-                            <span class="font-display text-[10px] font-bold uppercase tracking-widest text-pucMidBlue block">Destaque Global</span>
-                            <p class="text-xs font-normal text-black mt-1 font-body">Conectando empresas brasileiras aos mercados internacionais através de rigor científico e metodologias avançadas.</p>
+                            <span class="font-display text-xs font-bold uppercase tracking-widest text-pucMidBlue block">Destaque Global</span>
+                            <p class="text-sm font-normal text-black mt-1 font-body leading-relaxed">Conectando empresas brasileiras aos mercados internacionais através de rigor científico e metodologias avançadas.</p>
                         </div>
                     </div>
                 </div>
@@ -189,7 +189,7 @@
                     </p>
                     <div class="bg-pucMidBlue text-white p-8 mt-6">
                         <h3 class="text-sm font-black uppercase tracking-widest text-white mb-3 font-display">Nossa Missão</h3>
-                        <p class="text-sm sm:text-base text-white leading-relaxed font-body">
+                        <p class="text-base text-white leading-relaxed font-body">
                             Gerar conhecimento relevante sobre a inserção de empresas, governos e organizações brasileiras no cenário internacional. Valorizamos a interdisciplinaridade, a inovação metodológica e a formação de novos pesquisadores.
                         </p>
                     </div>
@@ -200,7 +200,7 @@
                         <div class="bg-white p-4 flex items-center justify-center min-h-[180px]">
                             <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_logo_nupin.png" alt="Logomarca NUPIN" class="max-h-36 object-contain" onerror="this.src='https://placehold.co/400x300/030053/ffffff?text=NUPIN+Logo'">
                         </div>
-                        <span class="block text-xs font-display font-bold uppercase tracking-widest text-white">Núcleo de Pesquisas em Negócios Internacionais</span>
+                        <span class="block text-xs sm:text-sm font-display font-bold uppercase tracking-widest text-white">Núcleo de Pesquisas em Negócios Internacionais</span>
                     </div>
 
                     <div class="bg-pucMidBlue text-white p-6">
@@ -208,22 +208,22 @@
                             <span>Informações Chave</span>
                             <i class="fa-solid fa-circle-info text-white"></i>
                         </h3>
-                        <ul class="space-y-3 text-xs font-display">
-                            <li class="flex justify-between py-1.5">
+                        <ul class="space-y-3 text-sm font-display">
+                            <li class="flex justify-between gap-2 py-1.5">
                                 <span class="text-white/90">Fundação:</span>
-                                <span class="font-bold text-white">2009</span>
+                                <span class="font-bold text-white text-right">2009</span>
                             </li>
-                            <li class="flex justify-between py-1.5">
+                            <li class="flex justify-between gap-2 py-1.5">
                                 <span class="text-white/90">Instituição:</span>
-                                <span class="font-bold text-white">PUC-Rio (IAG)</span>
+                                <span class="font-bold text-white text-right">PUC-Rio (IAG)</span>
                             </li>
-                            <li class="flex justify-between py-1.5">
+                            <li class="flex justify-between gap-2 py-1.5">
                                 <span class="text-white/90">Área:</span>
-                                <span class="font-bold text-white">Negócios Internacionais</span>
+                                <span class="font-bold text-white text-right">Negócios Internacionais</span>
                             </li>
-                            <li class="flex justify-between py-1.5">
+                            <li class="flex justify-between gap-2 py-1.5">
                                 <span class="text-white/90">Foco Principal:</span>
-                                <span class="font-bold text-white">Empresas Brasileiras & Globalização</span>
+                                <span class="font-bold text-white text-right">Empresas Brasileiras & Globalização</span>
                             </li>
                         </ul>
                     </div>
@@ -247,20 +247,20 @@
                         <div class="lg:col-span-3">
                             <div class="bg-white p-2">
                                 <img id="img-coordenacao" src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_clarice_foto.png" alt="Clarice Secches Kogut" class="team-thumb w-full aspect-square object-cover" onerror="this.src='https://placehold.co/400x400/030053/ffffff?text=Clarice+Kogut'">
-                                <span class="block mt-2 bg-pucLightBlue text-white text-[10px] font-bold uppercase px-2 py-1 text-center font-display">Coordenadora</span>
+                                <span class="block mt-2 bg-pucLightBlue text-white text-xs font-bold uppercase px-2 py-1 text-center font-display">Coordenadora</span>
                             </div>
                         </div>
-                        <div class="lg:col-span-9 space-y-4">
+                        <div class="lg:col-span-9 space-y-5">
                             <div>
                                 <h4 class="text-2xl font-black text-white font-display">Clarice Secches Kogut</h4>
-                                <p class="text-xs font-bold text-white uppercase tracking-wider mt-1 font-display">Professora Adjunta de Estratégia e Negócios Internacionais | IAG Escola de Negócios / PUC-Rio</p>
+                                <p class="text-xs sm:text-sm font-bold text-white uppercase tracking-wider mt-1 font-display">Professora Adjunta de Estratégia e Negócios Internacionais | IAG Escola de Negócios / PUC-Rio</p>
                             </div>
-                            <p class="text-sm text-white leading-relaxed text-justify font-body">
+                            <p class="text-sm sm:text-base text-white leading-relaxed text-justify font-body">
                                 Doutora em Gestão pelo Coppead Graduate School of Business (UFRJ). Pós-doutorado no IAG, PUC-Rio. Mestrado em Administração pela Columbia University (EUA). CFA (Chartered Financial Analyst) desde 2005. Pesquisa em negócios internacionais e estratégia, com foco em empresas de mercados emergentes, digitalização e empreendedorismo. Trabalhos publicados em importantes revistas internacionais, como <em>International Business Review, International Marketing Review, Journal of International Management, Management International Review, Multinational Business Review, Competitiveness Review, European Sport Management Quarterly</em> e <em>International Journal of Gender and Entrepreneurship</em>, além de artigos apresentados em conferências e capítulos de livros.
                             </p>
-                            <div class="bg-pucMidBlue text-white p-4 text-xs space-y-2 font-body">
-                                <p><strong class="font-display uppercase">Atuação Institucional:</strong> Coordenadora Central (diretoria) de Admissão e Registro da PUC-Rio. Coordenadora de estudos de internacionalização no NUPIN, do programa PEIEX-Rio (2022-2025), do programa de iniciação científica (PIBIC, 2022-2025) do IAG/PUC-Rio e de Pesquisas e Parcerias Internacionais (2022-2026).</p>
-                                <p><strong class="font-display uppercase">Reconhecimentos & Membros:</strong> Premiada/nomeada pelo melhor artigo em edições anteriores das conferências AIB e EIBA. Membro dos SIGs da AIB: Digitalização, métodos de ensino, Mercados Emergentes e Mulheres na AIB. Membro do comitê científico da divisão Estratégia (ESO) da ANPAD (2024-2027) e do Conselho da AIB-LAC (2024-2027). Editora associada dos periódicos <em>RAC, Internext</em> e <em>LABR</em>. Financiamentos de pesquisa: Bolsista FAPERJ (PSD-10), Cátedra CBF Academy/Coppead, PUC-Rio Bolsa de Produtividade, CNPq Chamada Universal, Jovem Cientista do Nosso Estado (FAPERJ).</p>
+                            <div class="bg-pucMidBlue text-white p-5 sm:p-6 text-sm leading-relaxed space-y-3 font-body">
+                                <p><strong class="font-display uppercase text-xs sm:text-sm">Atuação Institucional:</strong> Coordenadora Central (diretoria) de Admissão e Registro da PUC-Rio. Coordenadora de estudos de internacionalização no NUPIN, do programa PEIEX-Rio (2022-2025), do programa de iniciação científica (PIBIC, 2022-2025) do IAG/PUC-Rio e de Pesquisas e Parcerias Internacionais (2022-2026).</p>
+                                <p><strong class="font-display uppercase text-xs sm:text-sm">Reconhecimentos & Membros:</strong> Premiada/nomeada pelo melhor artigo em edições anteriores das conferências AIB e EIBA. Membro dos SIGs da AIB: Digitalização, métodos de ensino, Mercados Emergentes e Mulheres na AIB. Membro do comitê científico da divisão Estratégia (ESO) da ANPAD (2024-2027) e do Conselho da AIB-LAC (2024-2027). Editora associada dos periódicos <em>RAC, Internext</em> e <em>LABR</em>. Financiamentos de pesquisa: Bolsista FAPERJ (PSD-10), Cátedra CBF Academy/Coppead, PUC-Rio Bolsa de Produtividade, CNPq Chamada Universal, Jovem Cientista do Nosso Estado (FAPERJ).</p>
                             </div>
                         </div>
                     </div>
@@ -278,15 +278,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_angela_foto.png" alt="Angela Maria Cavalcanti da Rocha" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=AM'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Angela Maria Cavalcanti da Rocha</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Angela Maria Cavalcanti da Rocha</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisadora / COPPEAD</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">E-mail: angela@coppead.ufrj.br</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">E-mail: angela@coppead.ufrj.br</p>
                         </div>
                         <a href="http://lattes.cnpq.br/0095031067497364" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
 
@@ -296,15 +296,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_jorge_brantes_foto.png" alt="Jorge Brantes Ferreira" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=JB'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Jorge Brantes Ferreira</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Jorge Brantes Ferreira</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisador / IAG PUC-Rio</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">Email: jorge.brantes@iag.puc-rio.br</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">Email: jorge.brantes@iag.puc-rio.br</p>
                         </div>
                         <a href="http://lattes.cnpq.br/0457680155949405" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
 
@@ -314,15 +314,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_luiza_neves_foto.png" alt="Luiza Neves da Fonseca" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=LN'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Luiza Neves da Fonseca</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Luiza Neves da Fonseca</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisadora / Tec. Monterrey</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">Email: luizaneves@tec.mx</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">Email: luizaneves@tec.mx</p>
                         </div>
                         <a href="http://lattes.cnpq.br/7558751482765093" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
 
@@ -332,15 +332,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_henrique_fernandes_foto.png" alt="Henrique Pacheco" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=HP'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Henrique Pacheco</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Henrique Pacheco</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisador</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">E-mail: Henriquefpacheco@gmail.com</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">E-mail: Henriquefpacheco@gmail.com</p>
                         </div>
                         <a href="http://lattes.cnpq.br/7631422825754396" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
 
@@ -350,15 +350,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/servletrecuperafoto.gif" alt="Renato Dourado Cotta de Mello" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=RM'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Renato Dourado Cotta de Mello</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Renato Dourado Cotta de Mello</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisador / COPPEAD</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">E-mail: renato@coppead.ufrj.br</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">E-mail: renato@coppead.ufrj.br</p>
                         </div>
                         <a href="http://lattes.cnpq.br/4395069557821332" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
 
@@ -368,15 +368,15 @@
                             <div class="flex items-center space-x-4 mb-4">
                                 <img src="https://raw.githubusercontent.com/NupinIAGRio/site/main/site_bernardo_frossard_foto.png" alt="Bernardo Frossord Silva-Rego" class="team-thumb w-24 h-24 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=BF'">
                                 <div>
-                                    <h4 class="font-bold text-base sm:text-lg text-white font-display">Bernardo Frossord Silva-Rego</h4>
+                                    <h4 class="font-bold text-lg text-white font-display">Bernardo Frossord Silva-Rego</h4>
                                     <span class="inline-block mt-1 bg-pucLightBlue text-white text-xs font-display uppercase font-bold px-2.5 py-0.5">Pesquisador / UnigranRio</span>
                                 </div>
                             </div>
-                            <p class="text-xs text-white mb-4 font-body">E-mail: bernardo.rego@unigranrio.com.br</p>
+                            <p class="text-sm text-white mb-4 font-body break-all">E-mail: bernardo.rego@unigranrio.com.br</p>
                         </div>
                         <a href="http://lattes.cnpq.br/6722263226667885" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between bg-pucMidBlue hover:bg-pucLightBlue text-white px-4 py-3 text-xs font-bold uppercase tracking-wider transition-colors font-display">
                             <span>Currículo Lattes</span>
-                            <i class="fa-solid fa-external-link-alt text-[10px]"></i>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -387,42 +387,42 @@
                 <h3 class="text-sm font-black uppercase tracking-widest text-pucMidBlue mb-6 pb-2 font-display">2.3 - Alunos e Egressos Colaboradores</h3>
                 
                 <div class="bg-pucDarkBlue text-white p-6 sm:p-8">
-                    <ul class="space-y-3 text-sm text-white">
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Ana Costa</span>
-                            <span class="bg-pucLightBlue text-white text-xs font-bold px-2.5 py-1 uppercase font-display">Colaborador / Vídeo</span>
+                    <ul class="space-y-3 text-base text-white font-body">
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Ana Costa</span>
+                            <span class="bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Colaborador / Vídeo</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Maria Luiza da Fonseca Pimenta</span>
-                            <span class="text-xs text-white uppercase font-display">Colaboradora</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Maria Luiza da Fonseca Pimenta</span>
+                            <span class="text-xs sm:text-sm text-white uppercase font-display">Colaboradora</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Matheus de Moura Côrtes Coutinho</span>
-                            <span class="text-xs text-white uppercase font-display">Colaborador</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Matheus de Moura Côrtes Coutinho</span>
+                            <span class="text-xs sm:text-sm text-white uppercase font-display">Colaborador</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Ronald Silva</span>
-                            <span class="text-xs text-white uppercase font-display">Colaborador</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Ronald Silva</span>
+                            <span class="text-xs sm:text-sm text-white uppercase font-display">Colaborador</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Paulo Vinicius Petriz</span>
-                            <span class="bg-pucLightBlue text-white text-xs font-bold px-2.5 py-1 uppercase font-display">Vídeo sobre PEIEX</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Paulo Vinicius Petriz</span>
+                            <span class="bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Vídeo sobre PEIEX</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Joana Jahara</span>
-                            <span class="bg-pucLightBlue text-white text-xs font-bold px-2.5 py-1 uppercase font-display">Colaboradora / Vídeo</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Joana Jahara</span>
+                            <span class="bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Colaboradora / Vídeo</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Priscila Kremberg</span>
-                            <span class="bg-pucLightBlue text-white text-xs font-bold px-2.5 py-1 uppercase font-display">Colaboradora / Vídeo</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Priscila Kremberg</span>
+                            <span class="bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Colaboradora / Vídeo</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Emily Penalosa</span>
-                            <span class="text-xs text-white uppercase font-display">Colaboradora</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Emily Penalosa</span>
+                            <span class="text-xs sm:text-sm text-white uppercase font-display">Colaboradora</span>
                         </li>
-                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3">
-                            <span class="font-bold text-white font-display">Evelin Priscila Trindade</span>
-                            <span class="bg-pucLightBlue text-white text-xs font-bold px-2.5 py-1 uppercase font-display">Colaboradora / Vídeo</span>
+                        <li class="flex flex-wrap items-center justify-between gap-2 bg-pucMidBlue px-4 py-3.5">
+                            <span class="font-bold text-base sm:text-lg text-white font-display">Evelin Priscila Trindade</span>
+                            <span class="bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Colaboradora / Vídeo</span>
                         </li>
                     </ul>
                 </div>
@@ -443,25 +443,25 @@
                         <span class="text-xs font-display font-bold text-white bg-pucLightBlue px-3 py-1 inline-block">2023 – Atual</span>
                         <h3 class="text-xl sm:text-2xl font-black uppercase text-white mt-3 font-display">3.1 - Plataformas digitais e Internacionalização de empresas brasileiras</h3>
                     </div>
-                    <div class="space-y-6 text-sm text-white font-body">
+                    <div class="space-y-6 text-sm sm:text-base text-white font-body leading-relaxed">
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Objetivo:</strong>
-                            <p class="mt-1 text-white leading-relaxed">Entender como as plataformas e estratégias digitais podem auxiliar empresas brasileiras em seus processos de internacionalização. Investiga-se a questão por meio de diversos métodos de pesquisa.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Objetivo:</strong>
+                            <p class="mt-1 text-white">Entender como as plataformas e estratégias digitais podem auxiliar empresas brasileiras em seus processos de internacionalização. Investiga-se a questão por meio de diversos métodos de pesquisa.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Integrantes:</strong>
-                            <p class="mt-1 text-white text-xs">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Henrique Pacheco / Angela da Rocha / Luíza Neves Marques da Fonseca / Bernardo Frossard.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Integrantes:</strong>
+                            <p class="mt-1 text-white text-sm">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Henrique Pacheco / Angela da Rocha / Luíza Neves Marques da Fonseca / Bernardo Frossard.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Financiador(es):</strong>
-                            <p class="mt-1 text-white text-xs">Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do RJ (FAPERJ) - Bolsa JCNE | Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq Chamada Universal 10/2023) - Auxílio financeiro.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Financiador(es):</strong>
+                            <p class="mt-1 text-white text-sm">Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do RJ (FAPERJ) - Bolsa JCNE | Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq Chamada Universal 10/2023) - Auxílio financeiro.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Publicações Mais Relevantes:</strong>
-                            <ul class="mt-2 space-y-2 text-xs text-white">
-                                <li class="bg-pucMidBlue px-4 py-2.5">Silva-Rêgo, Bernardo; Kogut, Clarice. Digital IB risks: A systematic literature review through internalization lenses. <em>International Business Review</em>, v. 35, p. 102528, 2026.</li>
-                                <li class="bg-pucMidBlue px-4 py-2.5">Rocha, Angela Da; Fonseca, L.; Kogut, C. S. Small firm internationalization using digital platforms: an assessment and future research directions. <em>International Marketing Review</em>, v. 41, p. 981-1015, 2024.</li>
-                                <li class="bg-pucMidBlue px-4 py-2.5">Da Fonseca, Luíza Neves Marques; Kogut, Clarice Secches; Da Rocha, Angela. Anywhere in the world? The internationalization of small entrepreneurial ventures using a social media platform. <em>Management International Review</em>, v. 63, p. 673-696, 2023.</li>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Publicações Mais Relevantes:</strong>
+                            <ul class="mt-2 space-y-2.5 text-sm text-white">
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Silva-Rêgo, Bernardo; Kogut, Clarice. Digital IB risks: A systematic literature review through internalization lenses. <em>International Business Review</em>, v. 35, p. 102528, 2026.</li>
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Rocha, Angela Da; Fonseca, L.; Kogut, C. S. Small firm internationalization using digital platforms: an assessment and future research directions. <em>International Marketing Review</em>, v. 41, p. 981-1015, 2024.</li>
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Da Fonseca, Luíza Neves Marques; Kogut, Clarice Secches; Da Rocha, Angela. Anywhere in the world? The internationalization of small entrepreneurial ventures using a social media platform. <em>Management International Review</em>, v. 63, p. 673-696, 2023.</li>
                             </ul>
                         </div>
                     </div>
@@ -473,28 +473,28 @@
                         <span class="text-xs font-display font-bold text-white bg-pucLightBlue px-3 py-1 inline-block">2018 – Atual</span>
                         <h3 class="text-xl sm:text-2xl font-black uppercase text-white mt-3 font-display">3.2 - Processos de Internacionalização de empresas brasileiras</h3>
                     </div>
-                    <div class="space-y-6 text-sm text-white font-body">
+                    <div class="space-y-6 text-sm sm:text-base text-white font-body leading-relaxed">
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Objetivo:</strong>
-                            <p class="mt-1 text-white leading-relaxed">Entender os processos de internacionalização das grandes multinacionais brasileiras, comparativamente ao 1) de empresas de outros países emergentes e 2) de empresas de países desenvolvidos. Em especial, analisam-se questões institucionais, comportamentais e econômicas. O projeto explora as questões de <em>liabilities of emergingness</em> e de transferências de conhecimento.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Objetivo:</strong>
+                            <p class="mt-1 text-white">Entender os processos de internacionalização das grandes multinacionais brasileiras, comparativamente ao 1) de empresas de outros países emergentes e 2) de empresas de países desenvolvidos. Em especial, analisam-se questões institucionais, comportamentais e econômicas. O projeto explora as questões de <em>liabilities of emergingness</em> e de transferências de conhecimento.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Integrantes:</strong>
-                            <p class="mt-1 text-white text-xs">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Angela da Rocha.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Integrantes:</strong>
+                            <p class="mt-1 text-white text-sm">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Angela da Rocha.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Financiador(es):</strong>
-                            <p class="mt-1 text-white text-xs">FAPERJ & Pontifícia Universidade Católica do Rio de Janeiro – Bolsa (PSD-10 2019-2022).</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Financiador(es):</strong>
+                            <p class="mt-1 text-white text-sm">FAPERJ & Pontifícia Universidade Católica do Rio de Janeiro – Bolsa (PSD-10 2019-2022).</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Publicações:</strong>
-                            <ul class="mt-2 space-y-2 text-xs text-white">
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Da Rocha, Angela; Da Fonseca, Luíza Neves Marques; Kogut, Clarice Secches. Deciphering relocation paths: A systematic literature review of near-shoring and friend-shoring. <em>Journal of International Management</em>, v. -, p. 101282, 2025.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">da Fonseca, L. N. M., da Rocha, A., & Ferreira, J. B. (2024). Multilatinas’ foreign divestment and host country institutional uncertainty: is there a best entry strategy? <em>European Business Review</em>, 36(1), 71-88.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">da Fonseca, L. N. M., & da Rocha, A. (2023). Setbacks, interruptions and turnarounds in the internationalization process: a bibliometric and literature review of de-internationalization. <em>Management Review Quarterly</em>, 73(3), 1351-1384.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">da Fonseca, L. N. M., da Rocha, A., & Ferreira, J. B. (2023). Subsidiary divestment of EMNEs–does home country matter? <em>Journal of Business Research</em>, 168, 114203.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Kogut, Clarice Secches; Cotta De Mello, Renato Dourado; Rocha, Angela Da. International expansion for knowledge acquisition or knowledge acquisition for international expansion? <em>Multinational Business Review</em>, v. 28, p. 1-24, 2019.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Kogut, C. S.; Hermano, P. E.; Mello, Renato Dourado Cotta De; Fonseca, L. Natura goes shopping: the case of an emerging market multinational. <em>RAC</em>, v. 26, p. 1-17, 2022.</li>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Publicações:</strong>
+                            <ul class="mt-2 space-y-2.5 text-sm text-white">
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Da Rocha, Angela; Da Fonseca, Luíza Neves Marques; Kogut, Clarice Secches. Deciphering relocation paths: A systematic literature review of near-shoring and friend-shoring. <em>Journal of International Management</em>, v. -, p. 101282, 2025.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">da Fonseca, L. N. M., da Rocha, A., & Ferreira, J. B. (2024). Multilatinas’ foreign divestment and host country institutional uncertainty: is there a best entry strategy? <em>European Business Review</em>, 36(1), 71-88.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">da Fonseca, L. N. M., & da Rocha, A. (2023). Setbacks, interruptions and turnarounds in the internationalization process: a bibliometric and literature review of de-internationalization. <em>Management Review Quarterly</em>, 73(3), 1351-1384.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">da Fonseca, L. N. M., da Rocha, A., & Ferreira, J. B. (2023). Subsidiary divestment of EMNEs–does home country matter? <em>Journal of Business Research</em>, 168, 114203.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Kogut, Clarice Secches; Cotta De Mello, Renato Dourado; Rocha, Angela Da. International expansion for knowledge acquisition or knowledge acquisition for international expansion? <em>Multinational Business Review</em>, v. 28, p. 1-24, 2019.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Kogut, C. S.; Hermano, P. E.; Mello, Renato Dourado Cotta De; Fonseca, L. Natura goes shopping: the case of an emerging market multinational. <em>RAC</em>, v. 26, p. 1-17, 2022.</li>
                             </ul>
                         </div>
                     </div>
@@ -506,25 +506,25 @@
                         <span class="text-xs font-display font-bold text-white bg-pucLightBlue px-3 py-1 inline-block">2021 – Atual</span>
                         <h3 class="text-xl sm:text-2xl font-black uppercase text-white mt-3 font-display">3.3 - Internacionalização do esporte e futebol brasileiro</h3>
                     </div>
-                    <div class="space-y-6 text-sm text-white font-body">
+                    <div class="space-y-6 text-sm sm:text-base text-white font-body leading-relaxed">
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Objetivo:</strong>
-                            <p class="mt-1 text-white leading-relaxed">Entender o consumo e gestão do futebol brasileiro em comparação com outros modelos internacionais.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Objetivo:</strong>
+                            <p class="mt-1 text-white">Entender o consumo e gestão do futebol brasileiro em comparação com outros modelos internacionais.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Integrantes:</strong>
-                            <p class="mt-1 text-white text-xs">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Ana Costa.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Integrantes:</strong>
+                            <p class="mt-1 text-white text-sm">Clarice Secches Kogut (Coordenador) / Renato Dourado Cotta de Mello / Ana Costa.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Financiador(es) & Parcerias:</strong>
-                            <p class="mt-1 text-white text-xs">Confederação Brasileira de Futebol (CBF Academy, 2021) - Cooperação.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Financiador(es) & Parcerias:</strong>
+                            <p class="mt-1 text-white text-sm">Confederação Brasileira de Futebol (CBF Academy, 2021) - Cooperação.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Publicações & Working Papers:</strong>
-                            <ul class="mt-2 space-y-2 text-xs text-white">
-                                <li class="bg-pucMidBlue px-4 py-2.5">Carvalho, J. V.; Kogut, C. S.; Cordoba, M. Internationalisation strategy in sport: the case of Flamengo, the largest Brazilian football club. <em>European Sport Management Quarterly</em>, v. NA, p. 1-21, 2024.</li>
-                                <li class="bg-pucMidBlue px-4 py-2.5">Costa, Ana; Secches Kogut, Clarice. Brand building and image perception in women football: a cross-country comparison between Brazil and Germany. <em>Soccer and Society</em>, v. NA, p. 1-19, 2023.</li>
-                                <li class="bg-pucMidBlue px-4 py-2.5">Soares, H.; Kogut, C. S. Internationalisation and martial arts: the case of Carlson Gracie's Brazilian jiu-jitsu gym. <em>International Journal of Sport Management and Marketing</em>, v. 22, p. 406-426, 2022.</li>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Publicações & Working Papers:</strong>
+                            <ul class="mt-2 space-y-2.5 text-sm text-white">
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Carvalho, J. V.; Kogut, C. S.; Cordoba, M. Internationalisation strategy in sport: the case of Flamengo, the largest Brazilian football club. <em>European Sport Management Quarterly</em>, v. NA, p. 1-21, 2024.</li>
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Costa, Ana; Secches Kogut, Clarice. Brand building and image perception in women football: a cross-country comparison between Brazil and Germany. <em>Soccer and Society</em>, v. NA, p. 1-19, 2023.</li>
+                                <li class="bg-pucMidBlue px-4 py-3 leading-relaxed">Soares, H.; Kogut, C. S. Internationalisation and martial arts: the case of Carlson Gracie's Brazilian jiu-jitsu gym. <em>International Journal of Sport Management and Marketing</em>, v. 22, p. 406-426, 2022.</li>
                             </ul>
                         </div>
                     </div>
@@ -536,25 +536,25 @@
                         <span class="text-xs font-display font-bold text-white bg-pucLightBlue px-3 py-1 inline-block">2020 – Atual</span>
                         <h3 class="text-xl sm:text-2xl font-black uppercase text-white mt-3 font-display">3.4 - Empreendedorismo internacional brasileiro</h3>
                     </div>
-                    <div class="space-y-6 text-sm text-white font-body">
+                    <div class="space-y-6 text-sm sm:text-base text-white font-body leading-relaxed">
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Objetivo:</strong>
-                            <p class="mt-1 text-white leading-relaxed">Explorar as trajetórias internacionais de micro e pequenas empresas (MPEs). Micro e pequenas empresas são de suma importância para a economia nacional e a geração de empregos, mas ainda têm participação reduzida nas exportações do país. Examina-se o comportamento sob o enfoque do empreendedorismo internacional e dos estudos de <em>born globals</em>.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Objetivo:</strong>
+                            <p class="mt-1 text-white">Explorar as trajetórias internacionais de micro e pequenas empresas (MPEs). Micro e pequenas empresas são de suma importância para a economia nacional e a geração de empregos, mas ainda têm participação reduzida nas exportações do país. Examina-se o comportamento sob o enfoque do empreendedorismo internacional e dos estudos de <em>born globals</em>.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Integrantes:</strong>
-                            <p class="mt-1 text-white text-xs">Clarice Secches Kogut (Coordenador) / Henrique Pacheco / Angela da Rocha / Luíza Neves Marques da Fonseca.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Integrantes:</strong>
+                            <p class="mt-1 text-white text-sm">Clarice Secches Kogut (Coordenador) / Henrique Pacheco / Angela da Rocha / Luíza Neves Marques da Fonseca.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Financiador(es):</strong>
-                            <p class="mt-1 text-white text-xs">Agência de Promoção de Exportações do Brasil (Apex Brasil, 2020-2026) – Bolsa para Projeto de extensão.</p>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Financiador(es):</strong>
+                            <p class="mt-1 text-white text-sm">Agência de Promoção de Exportações do Brasil (Apex Brasil, 2020-2026) – Bolsa para Projeto de extensão.</p>
                         </div>
                         <div>
-                            <strong class="text-white font-bold uppercase text-xs font-display block">Publicações Relevantes:</strong>
-                            <ul class="mt-2 space-y-2 text-xs text-white">
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Kogut, C. S.; Skorupski, R.; De Mello, Renato Dourado. Combining effectuation and causation approaches in entrepreneurship: a 20+ years review. <em>Regepe Entrepreneurship and Small Business Journal</em>, p. e2226, 2023.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Kogut, C. S.; Fonseca, L.; Ferreira, J. Entrepreneurial environment attractiveness: a cross-country longitudinal cluster analysis. <em>Competitiveness Review</em>, v. 14, p. 95-116, 2022.</li>
-                                <li class="bg-pucDarkBlue px-4 py-2.5">Kogut, C. S.; Mejri, K. Female entrepreneurship in emerging markets: challenges of running a business in turbulent contexts and times. <em>International Journal of Gender and Entrepreneurship</em>, v. 14, p. 95-116, 2021.</li>
+                            <strong class="text-white font-bold uppercase text-xs sm:text-sm font-display block">Publicações Relevantes:</strong>
+                            <ul class="mt-2 space-y-2.5 text-sm text-white">
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Kogut, C. S.; Skorupski, R.; De Mello, Renato Dourado. Combining effectuation and causation approaches in entrepreneurship: a 20+ years review. <em>Regepe Entrepreneurship and Small Business Journal</em>, p. e2226, 2023.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Kogut, C. S.; Fonseca, L.; Ferreira, J. Entrepreneurial environment attractiveness: a cross-country longitudinal cluster analysis. <em>Competitiveness Review</em>, v. 14, p. 95-116, 2022.</li>
+                                <li class="bg-pucDarkBlue px-4 py-3 leading-relaxed">Kogut, C. S.; Mejri, K. Female entrepreneurship in emerging markets: challenges of running a business in turbulent contexts and times. <em>International Journal of Gender and Entrepreneurship</em>, v. 14, p. 95-116, 2021.</li>
                             </ul>
                         </div>
                     </div>
@@ -578,7 +578,7 @@
                         <div class="lg:col-span-9 space-y-3">
                             <span class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">Parceiro Institucional Estratégico</span>
                             <h3 class="text-2xl font-black text-white uppercase font-display">Apex Brasil</h3>
-                            <p class="text-sm text-white leading-relaxed font-body">
+                            <p class="text-sm sm:text-base text-white leading-relaxed font-body">
                                 A Agência Brasileira de Promoção de Exportações e Investimentos (Apex Brasil) é uma entidade vinculada ao governo federal que atua na promoção das exportações de produtos e serviços brasileiros, na internacionalização de empresas e na atração de investimentos estrangeiros para o país. Por meio de ações de capacitação, inteligência de mercado e apoio à inserção internacional, a Apex Brasil desempenha um papel estratégico no fortalecimento da presença do Brasil no comércio global.
                             </p>
                         </div>
@@ -592,32 +592,32 @@
                             <div class="h-20 flex items-center justify-center bg-white p-2">
                                 <img id="img-partner-monterrey" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=300&q=80" alt="Tecnológica de Monterrey" class="partner-logo max-h-16 object-contain" onerror="this.src='https://placehold.co/200x100/030053/ffffff?text=Tec+Monterrey'">
                             </div>
-                            <h4 class="font-bold text-sm text-white uppercase font-display">Universidade Tecnológica de Monterrey</h4>
-                            <span class="inline-block text-[10px] font-display font-bold bg-pucDarkBlue text-white px-2.5 py-1 uppercase">México</span>
+                            <h4 class="font-bold text-sm sm:text-base text-white uppercase font-display">Universidade Tecnológica de Monterrey</h4>
+                            <span class="inline-block text-xs font-display font-bold bg-pucDarkBlue text-white px-3 py-1 uppercase">México</span>
                         </div>
 
                         <div class="bg-pucDarkBlue text-white p-6 text-center space-y-4">
                             <div class="h-20 flex items-center justify-center bg-white p-2">
                                 <img id="img-partner-coppead" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=300&q=80" alt="COPPEAD UFRJ" class="partner-logo max-h-16 object-contain" onerror="this.src='https://placehold.co/200x100/030053/ffffff?text=COPPEAD+UFRJ'">
                             </div>
-                            <h4 class="font-bold text-sm text-white uppercase font-display">COPPEAD / UFRJ</h4>
-                            <span class="inline-block text-[10px] font-display font-bold bg-pucMidBlue text-white px-2.5 py-1 uppercase">Brasil - Rio de Janeiro</span>
+                            <h4 class="font-bold text-sm sm:text-base text-white uppercase font-display">COPPEAD / UFRJ</h4>
+                            <span class="inline-block text-xs font-display font-bold bg-pucMidBlue text-white px-3 py-1 uppercase">Brasil - Rio de Janeiro</span>
                         </div>
 
                         <div class="bg-pucMidBlue text-white p-6 text-center space-y-4">
                             <div class="h-20 flex items-center justify-center bg-white p-2">
                                 <img id="img-partner-unigranrio" src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=300&q=80" alt="UnigranRio" class="partner-logo max-h-16 object-contain" onerror="this.src='https://placehold.co/200x100/030053/ffffff?text=UnigranRio'">
                             </div>
-                            <h4 class="font-bold text-sm text-white uppercase font-display">UnigranRio</h4>
-                            <span class="inline-block text-[10px] font-display font-bold bg-pucDarkBlue text-white px-2.5 py-1 uppercase">Brasil</span>
+                            <h4 class="font-bold text-sm sm:text-base text-white uppercase font-display">UnigranRio</h4>
+                            <span class="inline-block text-xs font-display font-bold bg-pucDarkBlue text-white px-3 py-1 uppercase">Brasil</span>
                         </div>
 
                         <div class="bg-pucDarkBlue text-white p-6 text-center space-y-4">
                             <div class="h-20 flex items-center justify-center bg-pucLightBlue p-2">
                                 <i class="fa-solid fa-globe text-3xl text-white"></i>
                             </div>
-                            <h4 class="font-bold text-sm text-white uppercase font-display">Universidades Internacionais</h4>
-                            <span class="inline-block text-[10px] font-display font-bold bg-pucLightBlue text-white px-2.5 py-1 uppercase">Rede Global AIB</span>
+                            <h4 class="font-bold text-sm sm:text-base text-white uppercase font-display">Universidades Internacionais</h4>
+                            <span class="inline-block text-xs font-display font-bold bg-pucLightBlue text-white px-3 py-1 uppercase">Rede Global AIB</span>
                         </div>
                     </div>
                 </div>
@@ -635,7 +635,7 @@
                 <div class="bg-pucDarkBlue text-white p-8 space-y-4">
                     <div class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">2019 - 2025</div>
                     <h3 class="text-2xl font-black uppercase text-white font-display">PEIEX-Rio</h3>
-                    <p class="text-sm text-white leading-relaxed font-body">
+                    <p class="text-sm sm:text-base text-white leading-relaxed font-body">
                         Programa de Qualificação para Exportação. Capacitação e orientação especializada para empresas brasileiras iniciarem ou ampliarem suas exportações com segurança e inteligência de mercado.
                     </p>
                 </div>
@@ -643,7 +643,7 @@
                 <div class="bg-pucMidBlue text-white p-8 space-y-4">
                     <div class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">Contínuo</div>
                     <h3 class="text-2xl font-black uppercase text-white font-display">Projetos de Consultoria</h3>
-                    <p class="text-sm text-white leading-relaxed font-body">
+                    <p class="text-sm sm:text-base text-white leading-relaxed font-body">
                         Atuação prática em projetos de consultoria em negócios internacionais para organizações públicas e privadas, aplicando metodologias avançadas de estratégia global.
                     </p>
                 </div>
@@ -651,7 +651,7 @@
                 <div class="bg-pucDarkBlue text-white p-8 space-y-4">
                     <div class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">Personalizado</div>
                     <h3 class="text-2xl font-black uppercase text-white font-display">Cursos In-Company</h3>
-                    <p class="text-sm text-white leading-relaxed font-body">
+                    <p class="text-sm sm:text-base text-white leading-relaxed font-body">
                         Programas educacionais customizados para executivos e equipes corporativas com foco em expansão internacional, inteligência competitiva e gestão de mercados globais.
                     </p>
                 </div>
@@ -673,16 +673,16 @@
                             <img id="img-event-aib" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="AIB Logo" class="event-logo w-28 h-28 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=AIB-LAC'">
                         </div>
                         <h3 class="text-2xl font-black uppercase text-white mb-4 font-display">AIB-LAC (Academy of International Business - Latin America)</h3>
-                        <ul class="space-y-3 text-sm text-white font-body">
-                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-2.5">
+                        <ul class="space-y-3 text-sm sm:text-base text-white font-body">
+                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-3">
                                 <i class="fa-solid fa-calendar-check text-white"></i>
                                 <span><strong class="font-display">AIB-LAC 2025</strong> — Organização e Liderança Acadêmica</span>
                             </li>
-                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-2.5">
+                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-3">
                                 <i class="fa-solid fa-calendar-check text-white"></i>
                                 <span><strong class="font-display">AIB-LAC 2026</strong> — Planejamento e Comitê Científico</span>
                             </li>
-                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-2.5">
+                            <li class="flex items-center space-x-3 bg-pucMidBlue px-4 py-3">
                                 <i class="fa-solid fa-calendar-check text-white"></i>
                                 <span><strong class="font-display">AIB-LAC 2027</strong> — Programação Internacional</span>
                             </li>
@@ -697,17 +697,17 @@
                             <img id="img-event-eiba" src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=600&q=80" alt="EIBA Logo" class="event-logo w-28 h-28 object-cover bg-white shrink-0" onerror="this.src='https://placehold.co/300x300/030053/ffffff?text=EIBA'">
                         </div>
                         <div class="space-y-4 font-body">
-                            <div class="bg-pucDarkBlue p-4">
-                                <h4 class="font-bold text-base text-white font-display">41st EIBA Annual Conference (1-3 Dec 2015)</h4>
-                                <p class="text-xs text-white mt-1">Tema: <em>"International Business after the BRIC’s Rush"</em><br>Host: Pontifical Catholic University of Rio de Janeiro, Brazil.</p>
-                                <a href="http://eiba2015.eiba.org/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-white underline hover:text-pucLightBlue inline-flex items-center space-x-1 mt-2 font-display">
+                            <div class="bg-pucDarkBlue p-5 space-y-2">
+                                <h4 class="font-bold text-base sm:text-lg text-white font-display">41st EIBA Annual Conference (1-3 Dec 2015)</h4>
+                                <p class="text-sm text-white leading-relaxed">Tema: <em>"International Business after the BRIC’s Rush"</em><br>Host: Pontifical Catholic University of Rio de Janeiro, Brazil.</p>
+                                <a href="http://eiba2015.eiba.org/" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-bold text-white underline hover:text-pucLightBlue inline-flex items-center space-x-1.5 pt-1 font-display">
                                     <span>Acessar Arquivo EIBA 2015</span>
-                                    <i class="fa-solid fa-external-link-alt text-[9px]"></i>
+                                    <i class="fa-solid fa-external-link-alt text-xs"></i>
                                 </a>
                             </div>
-                            <div class="bg-pucDarkBlue p-4">
-                                <h4 class="font-bold text-base text-white font-display">AIB 2010 Annual Meeting (25-29 June 2010)</h4>
-                                <p class="text-xs text-white mt-1">Tema: <em>"International Business in Tough Times"</em><br>Host: Pontifical Catholic University of Rio de Janeiro, Brazil.</p>
+                            <div class="bg-pucDarkBlue p-5 space-y-2">
+                                <h4 class="font-bold text-base sm:text-lg text-white font-display">AIB 2010 Annual Meeting (25-29 June 2010)</h4>
+                                <p class="text-sm text-white leading-relaxed">Tema: <em>"International Business in Tough Times"</em><br>Host: Pontifical Catholic University of Rio de Janeiro, Brazil.</p>
                             </div>
                         </div>
                     </div>
@@ -722,7 +722,7 @@
                 <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-black font-display">Webinars</h2>
             </div>
 
-            <p class="text-base text-black leading-relaxed mb-8 max-w-4xl font-body">
+            <p class="text-base sm:text-lg text-black leading-relaxed mb-8 max-w-4xl font-body">
                 Discussões virtuais periódicas com pesquisadores internacionais e executivos líderes sobre o comércio exterior e os rumos dos negócios globais.
             </p>
 
@@ -732,14 +732,14 @@
                     <div class="space-y-4">
                         <span class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">Histórico</span>
                         <h3 class="text-2xl font-black uppercase text-white font-display">Webinars Realizados</h3>
-                        <p class="text-sm text-white leading-relaxed font-body">
+                        <p class="text-sm sm:text-base text-white leading-relaxed font-body">
                             Confira as gravações, temas debatidos e apresentações de edições anteriores promovidas pelo NUPIN com convidados nacionais e internacionais.
                         </p>
                     </div>
                     <div>
                         <a href="#" class="bg-pucMidBlue hover:bg-pucLightBlue text-white font-display text-xs font-bold uppercase tracking-wider px-6 py-3.5 transition-colors inline-flex items-center space-x-2">
                             <span>Veja mais</span>
-                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -749,8 +749,8 @@
                     <div class="space-y-4">
                         <span class="inline-block bg-pucLightBlue text-white text-xs font-display font-bold px-3 py-1 uppercase">Próximos Seminários</span>
                         <h3 class="text-2xl font-black uppercase text-white font-display">Webinars Agendados</h3>
-                        <div class="bg-pucDarkBlue text-white p-5 space-y-2 font-body text-sm">
-                            <p class="font-bold text-white font-display uppercase text-xs">Conteúdo de marcação — Próximo Seminário</p>
+                        <div class="bg-pucDarkBlue text-white p-5 space-y-2.5 font-body text-sm sm:text-base leading-relaxed">
+                            <p class="font-bold text-white font-display uppercase text-xs sm:text-sm">Conteúdo de marcação — Próximo Seminário</p>
                             <p class="text-white"><strong>Data e horário:</strong> [Inserir data, horário e fuso]</p>
                             <p class="text-white"><strong>Tema:</strong> [Inserir título do próximo webinar NUPIN]</p>
                             <p class="text-white"><strong>Convidado(a)s e mediação:</strong> [Inserir nomes, instituições e link de inscrição]</p>
@@ -773,25 +773,25 @@
                         <div class="space-y-6">
                             <h3 class="text-xl font-black uppercase text-white font-display">IAG – Escola de Negócios da PUC-Rio</h3>
                             
-                            <div class="space-y-4 text-sm text-white font-body">
+                            <div class="space-y-4 text-sm sm:text-base text-white font-body leading-relaxed">
                                 <div class="flex items-start space-x-3">
-                                    <i class="fa-solid fa-location-dot text-white mt-1"></i>
+                                    <i class="fa-solid fa-location-dot text-white mt-1.5"></i>
                                     <div>
-                                        <strong class="text-white block font-display uppercase text-xs">Endereço:</strong>
+                                        <strong class="text-white block font-display uppercase text-xs sm:text-sm">Endereço:</strong>
                                         <span>Rua Marquês de São Vicente, 225 – Gávea<br>Rio de Janeiro, RJ – CEP: 22541-900</span>
                                     </div>
                                 </div>
                                 <div class="flex items-start space-x-3">
-                                    <i class="fa-solid fa-phone text-white mt-1"></i>
+                                    <i class="fa-solid fa-phone text-white mt-1.5"></i>
                                     <div>
-                                        <strong class="text-white block font-display uppercase text-xs">Telefone:</strong>
+                                        <strong class="text-white block font-display uppercase text-xs sm:text-sm">Telefone:</strong>
                                         <span>(21) 2138-9240</span>
                                     </div>
                                 </div>
                                 <div class="flex items-start space-x-3">
-                                    <i class="fa-solid fa-envelope text-white mt-1"></i>
+                                    <i class="fa-solid fa-envelope text-white mt-1.5"></i>
                                     <div>
-                                        <strong class="text-white block font-display uppercase text-xs">E-mail:</strong>
+                                        <strong class="text-white block font-display uppercase text-xs sm:text-sm">E-mail:</strong>
                                         <span>nupin@iag.puc-rio.br</span>
                                     </div>
                                 </div>
@@ -799,7 +799,7 @@
                         </div>
 
                         <div class="pt-6">
-                            <p class="text-xs text-white mb-4 font-body">Tem interesse em parcerias, pesquisas ou dúvidas sobre o NUPIN? Entre em contato diretamente conosco:</p>
+                            <p class="text-sm text-white mb-4 font-body leading-relaxed">Tem interesse em parcerias, pesquisas ou dúvidas sobre o NUPIN? Entre em contato diretamente conosco:</p>
                             <a href="mailto:nupin@iag.puc-rio.br?subject=Contato via Site NUPIN" class="w-full bg-pucMidBlue hover:bg-pucLightBlue text-white font-display font-bold uppercase text-xs tracking-wider py-4 transition-colors block text-center">
                                 <i class="fa-solid fa-envelope mr-2"></i> Enviar E-mail para NUPIN
                             </a>
@@ -839,12 +839,12 @@
                     NUPIN
                 </div>
                 <div>
-                    <p class="text-xs font-bold uppercase tracking-wider font-display text-white">Núcleo de Pesquisas em Negócios Internacionais</p>
-                    <p class="text-[11px] text-white font-body">IAG — Escola de Negócios da PUC-Rio</p>
+                    <p class="text-xs sm:text-sm font-bold uppercase tracking-wider font-display text-white">Núcleo de Pesquisas em Negócios Internacionais</p>
+                    <p class="text-xs text-white font-body">IAG — Escola de Negócios da PUC-Rio</p>
                 </div>
             </div>
 
-            <div class="text-center md:text-right text-xs text-white space-y-1 font-body">
+            <div class="text-center md:text-right text-xs sm:text-sm text-white space-y-1 font-body">
                 <p>&copy; 2026 NUPIN PUC-Rio. Todos os direitos reservados.</p>
                 <p>Hospedagem GitHub Pages: <a href="https://missanakazz.github.io/nupin" target="_blank" rel="noopener noreferrer" class="text-white underline hover:text-pucLightBlue">https://missanakazz.github.io/nupin</a></p>
             </div>
