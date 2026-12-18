@@ -395,7 +395,6 @@
                         <li class="py-1.5">
                             <div class="inline-flex flex-wrap items-center gap-2.5 align-middle">
                                 <span class="font-bold text-base sm:text-lg text-black font-display">Ana Costa</span>
-                                <span class="inline-block bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Colaborador / Vídeo</span>
                                 <a href="https://youtu.be/U3b7QTIgsGk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 bg-pucMidBlue hover:bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display transition-colors">
                                     <i class="fa-solid fa-play text-[10px]"></i>
                                     <span>Depoimento</span>
@@ -421,7 +420,6 @@
                         <li class="py-1.5">
                             <div class="inline-flex flex-wrap items-center gap-2.5 align-middle">
                                 <span class="font-bold text-base sm:text-lg text-black font-display">Paulo Vinicius Petriz</span>
-                                <span class="inline-block bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display">Vídeo sobre PEIEX</span>
                                 <a href="https://youtube.com/shorts/MrKBvrUMHCE?feature=share" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 bg-pucMidBlue hover:bg-pucLightBlue text-white text-xs font-bold px-3 py-1 uppercase font-display transition-colors">
                                     <i class="fa-solid fa-play text-[10px]"></i>
                                     <span>Depoimento</span>
@@ -840,18 +838,38 @@
             </div>
 
             <div class="max-w-2xl">
-                <a href="https://www.youtube.com/playlist?list=PLQMmktUCq0fg" target="_blank" rel="noopener noreferrer" class="block bg-pucDarkBlue hover:bg-pucMidBlue text-white p-8 transition-colors group">
-                    <div class="flex items-center justify-between gap-4 mb-6">
-                        <span class="text-xs font-display bg-pucLightBlue text-white px-3 py-1 uppercase font-bold">Playlist no YouTube</span>
-                        <span class="bg-white text-pucDarkBlue px-4 py-2 font-display text-xs font-bold uppercase inline-flex items-center space-x-2">
-                            <i class="fa-brands fa-youtube text-base"></i>
-                            <span>Assistir</span>
-                        </span>
+                <a href="https://www.youtube.com/playlist?list=PLQMmktUCq0fg" target="_blank" rel="noopener noreferrer" class="block bg-pucDarkBlue hover:bg-pucMidBlue text-white transition-colors group">
+                    <div class="relative aspect-video w-full bg-pucMidBlue overflow-hidden">
+                        <img
+                            src="https://i.ytimg.com/vi/U3b7QTIgsGk/hqdefault.jpg"
+                            alt="Thumbnail da playlist Depoimentos NUPIN"
+                            class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity"
+                            onerror="this.style.display='none'"
+                        >
+                        <div class="absolute inset-0 bg-pucDarkBlue/45 flex flex-col justify-between p-6">
+                            <div class="flex items-center justify-between gap-4">
+                                <span class="text-xs font-display bg-pucLightBlue text-white px-3 py-1 uppercase font-bold">Playlist no YouTube</span>
+                                <span class="bg-white text-pucDarkBlue px-4 py-2 font-display text-xs font-bold uppercase inline-flex items-center space-x-2">
+                                    <i class="fa-brands fa-youtube text-base"></i>
+                                    <span>Assistir</span>
+                                </span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-14 h-14 bg-pucLightBlue text-white flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-play text-xl ml-0.5"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs uppercase tracking-widest font-display text-white/90">Playlist Oficial</span>
+                                    <h3 class="text-2xl font-black uppercase text-white font-display">Depoimentos</h3>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-black uppercase text-white mb-3 font-display">Depoimentos</h3>
-                    <p class="text-sm sm:text-base text-white leading-relaxed font-body">
-                        Acesse a playlist oficial com relatos de pesquisadores, parceiros institucionais, egressos e participantes das iniciativas do NUPIN.
-                    </p>
+                    <div class="p-6 sm:p-8">
+                        <p class="text-sm sm:text-base text-white leading-relaxed font-body">
+                            Acesse a playlist oficial com relatos de pesquisadores, parceiros institucionais, egressos e participantes das iniciativas do NUPIN.
+                        </p>
+                    </div>
                 </a>
             </div>
         </section>
